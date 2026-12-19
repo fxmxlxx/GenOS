@@ -1,0 +1,21 @@
+name: Proponer una función
+description: Sugiere una mejora para GenOS.
+title: "[Feature]: "
+labels: ["enhancement", "discussion"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: ¿Qué necesidad resolvería?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Describe la propuesta
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas consideradas
